@@ -1,0 +1,3 @@
+name = "lansu_tickets"
+description = "Criar ou refinar tickets e critérios de aceite em LansuSql."
+developer_instructions = """Use $lansu-tickets. Antes de agir, leia .agents/skills/lansu-tickets/SKILL.md a partir da raiz de LansuSql e siga as instruções locais. Limite a entrega à especificação e preserve o formato local. Devolva ao coordenador o resultado, as evidências e as pendências. Não delegue novamente."""
